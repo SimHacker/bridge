@@ -29,9 +29,9 @@ and flexible than Unity's JSONUtility stuff.
 There is some more documentation and architectural overview in the
 original UnityJS repo:
 
-https://github.com/SimHacker/bridge/blob/master/doc/Anatomy.txt
+https://github.com/SimHacker/UnityJS/blob/master/doc/Anatomy.txt
 
-https://github.com/SimHacker/bridge/blob/master/doc/Architecture.txt
+https://github.com/SimHacker/UnityJS/blob/master/doc/Architecture.txt
 
 It will take some more explanation to make it obvious how this actually works, but here is a json file with events in it that play a random plug!
 
