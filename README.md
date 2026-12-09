@@ -26,6 +26,8 @@ There are also a bunch of handy extension methods that make it more
 convenient to do common stuff with JSON.net. It's a lot more powerful
 and flexible than Unity's JSONUtility stuff.
 
+MIT licensed; third-party parts keep their own licenses, listed in [LICENSE](LICENSE).
+
 There is some more documentation and architectural overview in the
 original UnityJS repo:
 
